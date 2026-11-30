@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Justice Rose
+## The Collective
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/38919/910151-justice_rose.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/4/46984/927264-collective_b2.jpg" width="600" height="auto"/>
 </p>
 
-Justice Rose is a member of the New York City Police Department and daughter of Henrietta Rose. She and her husband Richard took in her mother after she was abducted by aliens. She truly didn't believe her mother but loved her just the same. She has to constantly argue with her husband over her mother.
+First Appearance: Marvel Adventures Fantastic Four #37 In 1951, a nuclear detonation in the Nevada desert left a single American cockroach alive, exposed to extreme levels of radiation. That cockroach would integrate itself into a nearby nest and that nest developed a collective consciousness. As the cockroach collective grew and developed, it would begin using humans as hosts for its immense numbers. Fifty-five years later, the collective, searching for a new host body, swarmed into the apartment of a man watching a news report covering the Fantastic Four.
 
-**First Appearance:** Silver Surfer #126 (3/1/1997)
+**First Appearance:** Marvel Adventures: Fantastic Four #37 (8/31/2008)
 
-[Character Details](https://comicvine.gamespot.com/justice-rose/4005-64714/)
+[Character Details](https://comicvine.gamespot.com/the-collective/4005-65283/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
