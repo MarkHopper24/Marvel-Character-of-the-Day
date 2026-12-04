@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Trudi Scarlotti
+## Gorr
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/12/129025/2607883-trudi.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/9909043-gorr.jpg" width="600" height="auto"/>
 </p>
 
-Trudi Scarlotti is the wife of Mark Scarlotti who is better known as Blacklash. They have one child together and she knows her husband is a mercenary for hire. She knows deep down inside that Mark can become a good man and wishes for him to be a normal guy. Mark decides to take one last assignment where the job is big and the money is really good. A man called the Architect hires a number of assassins to come to New York and offers them big money if they can kill him. Mark promises to burn his costume and destroy his whip after this assignment. All he wants to do is take care of his wife and kid.
+A Kronan, Gorr was the first to demonstrate to his fellow stone men how the atmosphere of Earth altered their strength to Hulk scale proportions, he was apart of their first Saturn to Earth invasion. However the invasion was discovered and stopped by the doctor and newly found God of Thunder, Thor.
 
-**First Appearance:** Elektra #5 (3/31/1997)
+**First Appearance:** Journey into Mystery #83 (8/1/1962)
 
-[Character Details](https://comicvine.gamespot.com/trudi-scarlotti/4005-24462/)
+[Character Details](https://comicvine.gamespot.com/gorr/4005-5560/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
