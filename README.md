@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Gorr
+## Janus
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/9909043-gorr.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/13/134753/5714736-img_0211.jpg" width="600" height="auto"/>
 </p>
 
-A Kronan, Gorr was the first to demonstrate to his fellow stone men how the atmosphere of Earth altered their strength to Hulk scale proportions, he was apart of their first Saturn to Earth invasion. However the invasion was discovered and stopped by the doctor and newly found God of Thunder, Thor.
+Janus was a creative individual and could have been a talented painter or poet but his psychopathic side disrupted his creativity. Janus discovered he had a split personality and could create a duplicate of himself. Janus was taken to the New Life Clinic and became a patient of Lionel Jeffries aka Scramble alongside Breakdown, Freakout and a young girl named Laura Dean who had a mutant sister named Goblyn. Scramble kept Janus and his other super powered patients inside large cylinders. Janus and the other patients were set free by during a fight between Omega and Alpha Flight.
 
-**First Appearance:** Journey into Mystery #83 (8/1/1962)
+**First Appearance:** Alpha Flight #48 (7/1/1987)
 
-[Character Details](https://comicvine.gamespot.com/gorr/4005-5560/)
+[Character Details](https://comicvine.gamespot.com/janus/4005-53979/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
