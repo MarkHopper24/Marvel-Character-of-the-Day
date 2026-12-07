@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## White Avenger
+## Hellspawn
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/8632/307682-89312-white-avenger.JPG" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/10/101073/1950691-hellspawndd.jpg" width="600" height="auto"/>
 </p>
 
-White Avenger is a member of the Supremacist which are a group of six superhuman enforcers that reside in the country of Azania that follow an apartheid policy. This group consist of White Avenger, Barricade, Captain Blaze, Voortrekker, Hungyr and Harrier where they are trained at a strictly classified secret Special Weapons Research Facility in Azania. The Supremacist have been training for months until they are called upon for a mission to invade Wakanda after the Black Panther was accused of murdering several citizens of Azania.
+During the Infinity War crossover, a number of heroes and even a few villains had doppelgangers made of themselves by the Magus, much like Spider-Man's Doppelganger. Daredevil's doppelganger, Hellspawn, looked more literally like Daredevil's demonic namesake. Later, when the creature died during the Fall from Grace story arc, it turned into Matt Murdoch's human form, albeit with horns. Daredevil used this as a way to fake the death of Matt Murdoch, and took on the new alias of Jack Batlin.
 
-**First Appearance:** Black Panther #2 (8/1/1988)
+**First Appearance:** The Infinity War #1 (6/30/1992)
 
-[Character Details](https://comicvine.gamespot.com/white-avenger/4005-51167/)
+[Character Details](https://comicvine.gamespot.com/hellspawn/4005-26805/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
