@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Kiefer
+## Feint
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11112/111123579/6371992-kiefer.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11161/111612243/9637418-2657979037-44697.jpg" width="600" height="auto"/>
 </p>
 
-Kiefer once worked for an unknown government agency who was linked with The Weapon X Program and gave Wolverine his Adamantium claws. Wolverine later threatened Kiefer's life, promising to kill him if he ever saw him again. Kiefer was created by Greg Rucka and Yoshitaka Amano, first appearing as the main antagonist for Elektra and Wolverine: The Redeemer.
+Carmen was raised by a single mother until she was five years old, when her mother met her stepfather. Her stepfather raised her as his own. She even adopted his last name. Despite this, she still had feelings of abandonment and fell in with similar outcasts at school, including Buddy Bartholomew, who Carmen secretly had a crush on. One day, Carmen and her friends came across a crashed alien spaceship. Inside, they found advanced technology that could be used to mimic superpowers. Using a pair of construction gloves built for demolition, she mimicked the abilities and style of Gambit, taking the name Gimmick.
 
-**First Appearance:** Elektra and Wolverine: The Redeemer #1 (1/1/2002)
+**First Appearance:** Marvel's Voices #1 (4/1/2020)
 
-[Character Details](https://comicvine.gamespot.com/kiefer/4005-146878/)
+[Character Details](https://comicvine.gamespot.com/feint/4005-167974/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
