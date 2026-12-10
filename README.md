@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Feint
+## Bruin
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11161/111612243/9637418-2657979037-44697.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/12/124259/9483699-14.jpg" width="600" height="auto"/>
 </p>
 
-Carmen was raised by a single mother until she was five years old, when her mother met her stepfather. Her stepfather raised her as his own. She even adopted his last name. Despite this, she still had feelings of abandonment and fell in with similar outcasts at school, including Buddy Bartholomew, who Carmen secretly had a crush on. One day, Carmen and her friends came across a crashed alien spaceship. Inside, they found advanced technology that could be used to mimic superpowers. Using a pair of construction gloves built for demolition, she mimicked the abilities and style of Gambit, taking the name Gimmick.
+Bruin was given up to an orphanage at an early age. When his mutant ability, the characteristics of a bear, manifested, the orphanage thought he would be a danger to the children. They tracked down an "uncle" (according to Bruin) who was willing to take him in. He was a sideshow hustler who put Bruin on display at circus.
 
-**First Appearance:** Marvel's Voices #1 (4/1/2020)
+**First Appearance:** X-Factor #2 (11/1/2024)
 
-[Character Details](https://comicvine.gamespot.com/feint/4005-167974/)
+[Character Details](https://comicvine.gamespot.com/bruin/4005-191081/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
