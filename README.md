@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Bruin
+## Sandra Ann Brockhurst
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/12/124259/9483699-14.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11112/111123579/6459776-sandra.jpg" width="600" height="auto"/>
 </p>
 
-Bruin was given up to an orphanage at an early age. When his mutant ability, the characteristics of a bear, manifested, the orphanage thought he would be a danger to the children. They tracked down an "uncle" (according to Bruin) who was willing to take him in. He was a sideshow hustler who put Bruin on display at circus.
+12 Year old Sandra Ann Brockhurst just wanted to get a drink at the gas station. Thomas Edward Hill just wanted to rob the gas station. When Sandra saw the robber, she dropped her drink, spooking Thomas. In a reflex he shot her. The Hulk took revenge on Thomas for killing a 12 year old girl.
 
-**First Appearance:** X-Factor #2 (11/1/2024)
+**First Appearance:** The Immortal Hulk #1 (8/1/2018)
 
-[Character Details](https://comicvine.gamespot.com/bruin/4005-191081/)
+[Character Details](https://comicvine.gamespot.com/sandra-ann-brockhurst/4005-148499/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
