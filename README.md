@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Sandra Ann Brockhurst
+## Fiddler
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11112/111123579/6459776-sandra.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11120/111202536/4234248-the%20fiddler.jpg" width="600" height="auto"/>
 </p>
 
-12 Year old Sandra Ann Brockhurst just wanted to get a drink at the gas station. Thomas Edward Hill just wanted to rob the gas station. When Sandra saw the robber, she dropped her drink, spooking Thomas. In a reflex he shot her. The Hulk took revenge on Thomas for killing a 12 year old girl.
+The Fiddler was a nazi operative who could somehow use the vibration and pitch of his fiddle for various offensive effects. He was sent to America in a plot to assassinate several anti-nazi senators. In this plot, other operatives would go to the homes of the politicians posing as butlers and rig the household radios with a device set to blow up as soon as it heard the Fiddler's tune. The radios were also set up so they only broadcasted the Fiddler's performance.
 
-**First Appearance:** The Immortal Hulk #1 (8/1/2018)
+**First Appearance:** Captain America Comics #7 (10/31/1941)
 
-[Character Details](https://comicvine.gamespot.com/sandra-ann-brockhurst/4005-148499/)
+[Character Details](https://comicvine.gamespot.com/fiddler/4005-109901/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
