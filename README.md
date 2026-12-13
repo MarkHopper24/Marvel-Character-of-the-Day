@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Fiddler
+## Quoggoth
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11120/111202536/4234248-the%20fiddler.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/77/2089112-shuma_gorath_dlc_36852_640screen.jpg" width="600" height="auto"/>
 </p>
 
-The Fiddler was a nazi operative who could somehow use the vibration and pitch of his fiddle for various offensive effects. He was sent to America in a plot to assassinate several anti-nazi senators. In this plot, other operatives would go to the homes of the politicians posing as butlers and rig the household radios with a device set to blow up as soon as it heard the Fiddler's tune. The radios were also set up so they only broadcasted the Fiddler's performance.
+Quoggoth was originally created by the many-angled chaos lord known as Shuma-Gorath and served for aeons as his disciple, but when Quoggoth began fancying himself more powerful than Shuma-Gorath, he rebelled and clashed with his former master in the skies above Earth during the time of the dinosaurs.
 
-**First Appearance:** Captain America Comics #7 (10/31/1941)
+**First Appearance:** Wolverine: First Class #12 (4/1/2009)
 
-[Character Details](https://comicvine.gamespot.com/fiddler/4005-109901/)
+[Character Details](https://comicvine.gamespot.com/quoggoth/4005-19150/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
