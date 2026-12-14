@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Quoggoth
+## Black Baron
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/77/2089112-shuma_gorath_dlc_36852_640screen.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/5344/2196604-black_baron_01.jpg" width="600" height="auto"/>
 </p>
 
-Quoggoth was originally created by the many-angled chaos lord known as Shuma-Gorath and served for aeons as his disciple, but when Quoggoth began fancying himself more powerful than Shuma-Gorath, he rebelled and clashed with his former master in the skies above Earth during the time of the dinosaurs.
+With a long line of ancestors involved and practiced in the supernatural and dark arts, in the 17th century, Rupert Kemp made a pact with Satan. Wishing for immortality and power he was granted immortality and power by the way of becoming a creature that was both Vampire and Werewolf. Powerful and blood thirsty he was responsible for a string of attacks and murders. In modern times, still a deadly and vicious killer, he often committed brutal murders. An encounter with Courtney Ross and Captain Britain however, leaving the Vampire, Werewolf slain, with his soul Satan's to claim.
 
-**First Appearance:** Wolverine: First Class #12 (4/1/2009)
+**First Appearance:** Super Spider-Man and Captain Britain #235 (8/10/1977)
 
-[Character Details](https://comicvine.gamespot.com/quoggoth/4005-19150/)
+[Character Details](https://comicvine.gamespot.com/black-baron/4005-62872/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
