@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Fritz Krotze
+## Dominator
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/229/141025-156114-fritz-krotze.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/35816/831982-wizwarriorsmc24.jpg" width="600" height="auto"/>
 </p>
 
-Growing up a wealthy man, Fritz Krotze could never get enough money under his belt. He went to college to gain the appropriate skills, and then built a weapons manufacturing plant from scratch, knowing the big bucks were in Department of Defense contracts. With time and hard work, the man produced a monster in the industry: Krotze International
+Dominator is the leader of the Wizard's Warriors. She was the only member over the Warriors to accompany Wizard into the The Negative Zone. She uses a Cosmic Helmet to protect herself from psychic attacks, and it helped Wizard to track Wizard's Warriors. Both her and Wizard were single handedly apprehended by Reed Richards.
 
-**First Appearance:** Spitfire and the Troubleshooters #1 (10/1/1986)
+**First Appearance:** Fantastic Five #2 (11/30/1999)
 
-[Character Details](https://comicvine.gamespot.com/fritz-krotze/4005-18444/)
+[Character Details](https://comicvine.gamespot.com/dominator/4005-48785/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
