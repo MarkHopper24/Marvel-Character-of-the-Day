@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Mr. Termineus
+## Innocent Bystander
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/8/81783/1825627-mister_termineus.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/8/83918/6510483-innocentbystander.jpg" width="600" height="auto"/>
 </p>
 
-Mr. Termineus was a member of the Fallen Stars, he was the dream of endpoint and wanted to bring everything to the end back to the darkness. He claims has been around before the Great Cataclysm and has met Jesus Christ. He even married Sorrow a fellow Fallen Star,but to remain true to himself treated her badly even though he loved her deeply.
+It is unknown if the Innocent Bystander is a creature that can disguise itself as an antique or if it was originally a person that has been turned into a murderous figurine. Regardless, the lore behind the antique is that it is jinxed and that every person that has ever owned it has been horribly murdered.
 
-**First Appearance:** Man-Thing #1 (12/1/1997)
+**First Appearance:** Journey into Mystery #5 (2/28/1953)
 
-[Character Details](https://comicvine.gamespot.com/mr-termineus/4005-58435/)
+[Character Details](https://comicvine.gamespot.com/innocent-bystander/4005-149290/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
