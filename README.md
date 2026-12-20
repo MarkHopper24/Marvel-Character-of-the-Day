@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Innocent Bystander
+## Valesh Malafect
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/8/83918/6510483-innocentbystander.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/5344/4192262-valesh%20malafect%2001.jpg" width="600" height="auto"/>
 </p>
 
-It is unknown if the Innocent Bystander is a creature that can disguise itself as an antique or if it was originally a person that has been turned into a murderous figurine. Regardless, the lore behind the antique is that it is jinxed and that every person that has ever owned it has been horribly murdered.
+Valesh Malafect was a smuggler whom started out as a friend of Cyclops' father, Corsair. The two later split over a bitter rivalry after which Valesh was put into a live-preserve space-pod by Corsair. Angered greatly, Valesh gathered his own grew and got himself a spaceship which he called the Desolation. He also fathered a young girl named Vileena, with an unknown mother.
 
-**First Appearance:** Journey into Mystery #5 (2/28/1953)
+**First Appearance:** Cyclops #6 (12/31/2014)
 
-[Character Details](https://comicvine.gamespot.com/innocent-bystander/4005-149290/)
+[Character Details](https://comicvine.gamespot.com/valesh-malafect/4005-109162/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
