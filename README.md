@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Peter Seyfert
+## Andrew
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/4/46731/1560165-peter_seyfert_sentinel.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/4/46984/5822525-andrew%209.jpg" width="600" height="auto"/>
 </p>
 
-Peter was a single parrent whom raised his two sons Juston and Chris and at the same time was owner of Seyfert Salvage. It was in his scrabyard that Juston found a defunct Sentinel unit witch he restored. At first, Peter was not aware of Juston's secret Sentinel, but eventually he and many others found out. Some months later, Juston attended Avengers Academy, despite what Peter thought best for him. He even tried to convince him to come back, Juston however refused. Peter now work still at his hometown and takes care of his other son Chris.
+Years ago in Milwaukee, Andrew met Matt at Coolio Beans Coffee Shop. Seeing Matt display his mutant abilities, Andrew left him a newspaper with an ad circled wanting super-humans and mutants. Andrew lined up a gig for Matt to impersonate Mr. Fantastic at Water Wizard 's birthday party. From there, Andrew lined up similar jobs for other villains and children of C. E. O.'s. Andrew and Matt began a personal relationship amidst their business relationship. Eventually, Matt wanted to be a real superhero and put his powers to good use. Matt said he would call himself Flatman and Andrew could be Paperboy. Andrew didn't believe that was realistic and left Matt.
 
-**First Appearance:** Sentinel #1 (6/30/2003)
+**First Appearance:** Great Lakes Avengers #3 (2/28/2017)
 
-[Character Details](https://comicvine.gamespot.com/peter-seyfert/4005-59504/)
+[Character Details](https://comicvine.gamespot.com/andrew/4005-138772/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
