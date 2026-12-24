@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Teresa
+## Satrina
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11158/111583675/8469160-294.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/5226/198863-16123-satrina.jpg" width="600" height="auto"/>
 </p>
 
-Teresa was a Peruvian mutant who embraced the communist Shining Path to overthrow the Peruvian government. Along with her colleagues she broke the path's leader, Ernesto Sanz, out of jail and captured Cable when he tried to infiltrate their camp. She then destroyed an important lumber camp.
+Satrina was the lover of Kartag, the giant who was commanded by the Norns to guard the Twilight Well. Apparently their relationship lacked a bit of communication, because Satrina was unaware of her lover's special duty to the Norns. When she could not prevent Thor and his friends from advancing on the well, she led them directly to Kartag, hoping that he would finish them off.
 
-**First Appearance:** Cable #97 (11/30/2001)
+**First Appearance:** Thor #196 (2/29/1972)
 
-[Character Details](https://comicvine.gamespot.com/teresa/4005-176717/)
+[Character Details](https://comicvine.gamespot.com/satrina/4005-37463/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
