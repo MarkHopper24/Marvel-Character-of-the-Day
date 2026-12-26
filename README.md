@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Simon Krieger
+## Skooka
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/10/103503/5378926-simon%20krieger.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/38919/898881-skooka_001.jpg" width="600" height="auto"/>
 </p>
 
-Simon Krieger was the Vice President of Republic Oil & Natural Gas the company that would become the Roxxon Energy Corporation. Simon along with the rest of Republic Oil & Natural Gas wanted to buy Stark Industries and went to great lengths to try and sabotage the plant to get Tony Stark to sell it. They were even responsible for the deaths of Howard Stark and Maria Stark in hopes that Tony would be to poorly equipped and not up to task for running a company.
+Skooka is the daughter of Hunkir, and princess of the Plykatzin quadrant. One day she would become ruler. As a gift, her father got her the thing she wanted from the moment she saw it, a piece of the Gleambody - the Silver Surfer's head. It was a present for her upcoming transformation. But another transformation came from the gift and she was transformed into a Silver Surfer.
 
-**First Appearance:** Iron Man: The Iron Age #1 (8/1/1998)
+**First Appearance:** Silver Surfer #115 (4/1/1996)
 
-[Character Details](https://comicvine.gamespot.com/simon-krieger/4005-131988/)
+[Character Details](https://comicvine.gamespot.com/skooka/4005-64225/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
