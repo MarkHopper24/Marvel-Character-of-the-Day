@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Skooka
+## Icon
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/38919/898881-skooka_001.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/4/48250/924814-icon.jpg" width="600" height="auto"/>
 </p>
 
-Skooka is the daughter of Hunkir, and princess of the Plykatzin quadrant. One day she would become ruler. As a gift, her father got her the thing she wanted from the moment she saw it, a piece of the Gleambody - the Silver Surfer's head. It was a present for her upcoming transformation. But another transformation came from the gift and she was transformed into a Silver Surfer.
+When Excalibur were visiting the African Nation of Wakanda, on business for the Braddock Foundation, Icon was spying on them, and the king of his country. After observing Lockheed and Kitty Pryde relaxing, Icon them made his way to a party hosted by the countries King, the Black Panther, with the guests of Captain America, the Current Iron Man, Captain Britain and Meggan.
 
-**First Appearance:** Silver Surfer #115 (4/1/1996)
+**First Appearance:** Excalibur #59 (12/31/1992)
 
-[Character Details](https://comicvine.gamespot.com/skooka/4005-64225/)
+[Character Details](https://comicvine.gamespot.com/icon/4005-27332/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
