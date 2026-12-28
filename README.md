@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Icon
+## Takuya Yamashiro
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/4/48250/924814-icon.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11141/111417740/8902588-spider-man_vol_4_7_g%253fmez_variant_textless.jpg" width="600" height="auto"/>
 </p>
 
-When Excalibur were visiting the African Nation of Wakanda, on business for the Braddock Foundation, Icon was spying on them, and the king of his country. After observing Lockheed and Kitty Pryde relaxing, Icon them made his way to a party hosted by the countries King, the Black Panther, with the guests of Captain America, the Current Iron Man, Captain Britain and Meggan.
+Takuya Yamashiro is the Spider-Man of Earth-51778. He was a motocross driver and son of the astrophysicist Dr. Hiroshi Yamashiro. In one of his races, Takuya received telepathic messages from the alien Garia, that lead him to investigate a crashed Ufo, the Marveller. The incident attracted the villain Dr. Monster and his Iron Cross Army. Takuya recieved a transfusion of blood from the alien Garia, and recieved spider-like powers to began a fight against the Iron Cross Army.
 
-**First Appearance:** Excalibur #59 (12/31/1992)
+**First Appearance:** Bōkenō #197806 (6/1/1978)
 
-[Character Details](https://comicvine.gamespot.com/icon/4005-27332/)
+[Character Details](https://comicvine.gamespot.com/takuya-yamashiro/4005-111897/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
