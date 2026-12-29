@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Takuya Yamashiro
+## Astrolabe
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11141/111417740/8902588-spider-man_vol_4_7_g%253fmez_variant_textless.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11112/111123579/4986969-guardians%20of%20infinity%20%282015-%29%20001-000.jpg" width="600" height="auto"/>
 </p>
 
-Takuya Yamashiro is the Spider-Man of Earth-51778. He was a motocross driver and son of the astrophysicist Dr. Hiroshi Yamashiro. In one of his races, Takuya received telepathic messages from the alien Garia, that lead him to investigate a crashed Ufo, the Marveller. The incident attracted the villain Dr. Monster and his Iron Cross Army. Takuya recieved a transfusion of blood from the alien Garia, and recieved spider-like powers to began a fight against the Iron Cross Army.
+The man known as Astrolabe is actually named Al-Hasan. He was a human member of a group known as The Guardians in the year 1000. Astrolabe holds a sentient star inside his mind. Astrolabe was created by Dan Abnett and Carlo Barberi and first appeared in Guardians of Infinity issue 1 (2016).
 
-**First Appearance:** Bōkenō #197806 (6/1/1978)
+**First Appearance:** Guardians of Infinity #1 (2/29/2016)
 
-[Character Details](https://comicvine.gamespot.com/takuya-yamashiro/4005-111897/)
+[Character Details](https://comicvine.gamespot.com/astrolabe/4005-125535/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
