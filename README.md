@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Astrolabe
+## Vivian Morgan
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/11112/111123579/4986969-guardians%20of%20infinity%20%282015-%29%20001-000.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/37015/962927-vivian_morgan2.jpg" width="600" height="auto"/>
 </p>
 
-The man known as Astrolabe is actually named Al-Hasan. He was a human member of a group known as The Guardians in the year 1000. Astrolabe holds a sentient star inside his mind. Astrolabe was created by Dan Abnett and Carlo Barberi and first appeared in Guardians of Infinity issue 1 (2016).
+Initially, Vivian retained her personality while Morgan manipulated her activities. Then Morgan's personality took over and transformed Vivian's body to a duplicate of her original, long deceased body. Morgan presumably has used the body in most of her modern appearances (those not involving time travel), but there is nothing left of Vivian. Uncertain if Morgan has absorbed Vivian's scientific knowledge.
 
-**First Appearance:** Guardians of Infinity #1 (2/29/2016)
+**First Appearance:** Namor, the Sub-Mariner #58 (1/1/1995)
 
-[Character Details](https://comicvine.gamespot.com/astrolabe/4005-125535/)
+[Character Details](https://comicvine.gamespot.com/vivian-morgan/4005-66208/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
