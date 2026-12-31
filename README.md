@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Vivian Morgan
+## Aine
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/3/37015/962927-vivian_morgan2.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/6/62795/5196551-aine.jpg" width="600" height="auto"/>
 </p>
 
-Initially, Vivian retained her personality while Morgan manipulated her activities. Then Morgan's personality took over and transformed Vivian's body to a duplicate of her original, long deceased body. Morgan presumably has used the body in most of her modern appearances (those not involving time travel), but there is nothing left of Vivian. Uncertain if Morgan has absorbed Vivian's scientific knowledge.
+The daughter of the emperor and empress, she has her father's skin and seems to possess much of his same physiology as well, she demonstrates having super strength when on the planet Euphoria, she lifts a large gemstone (roughly the size of a car) out of the ground and tosses it with ease. This occurred in Empress #6.
 
-**First Appearance:** Namor, the Sub-Mariner #58 (1/1/1995)
+**First Appearance:** Empress #1 (6/30/2016)
 
-[Character Details](https://comicvine.gamespot.com/vivian-morgan/4005-66208/)
+[Character Details](https://comicvine.gamespot.com/aine/4005-129428/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
