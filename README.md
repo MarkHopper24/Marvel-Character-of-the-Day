@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Aine
+## Pinch
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/6/62795/5196551-aine.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/7661/3700743-pinch_%28earth-616%29_002.jpg" width="600" height="auto"/>
 </p>
 
-The daughter of the emperor and empress, she has her father's skin and seems to possess much of his same physiology as well, she demonstrates having super strength when on the planet Euphoria, she lifts a large gemstone (roughly the size of a car) out of the ground and tosses it with ease. This occurred in Empress #6.
+Pinch is a mercenary currently operating as a member of an assault team working for The Offer, alongside Wolverine and several other individuals. Her powers, if any, are currently unknown. She appears to be intimate with Logan, though it's unconfirmed whether they're involved.
 
-**First Appearance:** Empress #1 (6/30/2016)
+**First Appearance:** Wolverine #1 (4/30/2014)
 
-[Character Details](https://comicvine.gamespot.com/aine/4005-129428/)
+[Character Details](https://comicvine.gamespot.com/pinch/4005-99534/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
