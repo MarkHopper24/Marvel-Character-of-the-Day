@@ -4,16 +4,16 @@
 <img src="https://logos-world.net/wp-content/uploads/2020/12/Marvel-Entertainment-Logo.png" alt="Marvel Logo" width="350" height="auto">
 </p>
 
-## Pinch
+## Christian Walker
 <p align="center">
-<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/0/7661/3700743-pinch_%28earth-616%29_002.jpg" width="600" height="auto"/>
+<img src="https://comicvine.gamespot.com/a/uploads/scale_medium/1/15776/10103765-christian_walker.jpg" width="600" height="auto"/>
 </p>
 
-Pinch is a mercenary currently operating as a member of an assault team working for The Offer, alongside Wolverine and several other individuals. Her powers, if any, are currently unknown. She appears to be intimate with Logan, though it's unconfirmed whether they're involved.
+Deep into prehistoric times, the Cro-Magnon man who would become known as Christian Walker fought his rival over a woman in what became the first superpowered battle between the first two superpowered beings. They fought to a stalemate, as they would again and again over the millennia. As time moved on, he evolved into the appearance of a human but was clearly not human. He did not age, nor could anything seem to harm or kill him. However, his mind was not as unlimited as his lifespan. No matter how many years he had lived, he could only remember the previous hundred years clearly. Everything earlier than that was jumbled and incomplete, if he could remember it at all.
 
-**First Appearance:** Wolverine #1 (4/30/2014)
+**First Appearance:** Powers #1 (4/30/2000)
 
-[Character Details](https://comicvine.gamespot.com/pinch/4005-99534/)
+[Character Details](https://comicvine.gamespot.com/christian-walker/4005-2997/)
 
 <h2>What is this repository?</h2>
 Marvel Character of the Day is a PowerShell-based application hosted in GitHub that provides information about a different Marvel character each day. The repository picks a random character daily @ 5am UTC.
